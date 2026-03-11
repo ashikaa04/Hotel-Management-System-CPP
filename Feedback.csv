@@ -1,0 +1,51 @@
+Feedback_ID,Customer_ID,Feedback_Text,Sentiment,Date
+FB501,CUST1112,Room was clean and staff friendly.,Positive,2025-07-19
+FB502,CUST1062,Great view from the balcony.,Positive,2025-08-08
+FB503,CUST1022,Great view from the balcony.,Positive,2025-08-27
+FB504,CUST1029,Room was clean and staff friendly.,Positive,2025-07-16
+FB505,CUST1107,Reception was rude.,Negative,2025-08-20
+FB506,CUST1053,"Excellent stay, will come again!",Positive,2025-08-13
+FB507,CUST1077,Great view from the balcony.,Positive,2025-08-30
+FB508,CUST1019,Happy with the quick check-in process.,Positive,2025-07-16
+FB509,CUST1102,Happy with the quick check-in process.,Positive,2025-10-01
+FB510,CUST1075,Great view from the balcony.,Positive,2025-09-26
+FB511,CUST1106,Room smelled bad on arrival.,Negative,2025-08-13
+FB512,CUST1099,"Excellent stay, will come again!",Positive,2025-10-03
+FB513,CUST1024,Room smelled bad on arrival.,Negative,2025-07-29
+FB514,CUST1080,Reception was rude.,Negative,2025-08-22
+FB515,CUST1085,Room smelled bad on arrival.,Negative,2025-09-19
+FB516,CUST1066,Room was clean and staff friendly.,Positive,2025-07-15
+FB517,CUST1034,Room was clean and staff friendly.,Positive,2025-08-01
+FB518,CUST1118,Reception was rude.,Negative,2025-09-28
+FB519,CUST1093,Reception was rude.,Negative,2025-10-13
+FB520,CUST1088,Great view from the balcony.,Positive,2025-07-22
+FB521,CUST1044,"Excellent stay, will come again!",Positive,2025-07-17
+FB522,CUST1059,Breakfast options were limited.,Negative,2025-08-22
+FB523,CUST1114,Breakfast options were limited.,Negative,2025-09-30
+FB524,CUST1076,AC was not working properly.,Negative,2025-08-20
+FB525,CUST1009,Happy with the quick check-in process.,Positive,2025-09-11
+FB526,CUST1030,Room smelled bad on arrival.,Negative,2025-08-06
+FB527,CUST1049,Great view from the balcony.,Positive,2025-08-02
+FB528,CUST1050,Breakfast options were limited.,Negative,2025-07-27
+FB529,CUST1017,Room smelled bad on arrival.,Negative,2025-07-18
+FB530,CUST1014,Great view from the balcony.,Positive,2025-09-17
+FB531,CUST1003,Great view from the balcony.,Positive,2025-08-04
+FB532,CUST1026,Reception was rude.,Negative,2025-08-13
+FB533,CUST1067,AC was not working properly.,Negative,2025-08-27
+FB534,CUST1065,Reception was rude.,Negative,2025-08-03
+FB535,CUST1054,Housekeeping missed the second day.,Negative,2025-09-11
+FB536,CUST1020,Room smelled bad on arrival.,Negative,2025-08-01
+FB537,CUST1078,Breakfast options were limited.,Negative,2025-07-15
+FB538,CUST1013,Great view from the balcony.,Positive,2025-09-26
+FB539,CUST1023,Service was slow but food was good.,Neutral,2025-09-14
+FB540,CUST1061,Housekeeping missed the second day.,Negative,2025-07-16
+FB541,CUST1079,AC was not working properly.,Negative,2025-10-01
+FB542,CUST1098,"Excellent stay, will come again!",Positive,2025-08-09
+FB543,CUST1005,Great view from the balcony.,Positive,2025-08-31
+FB544,CUST1069,Reception was rude.,Negative,2025-07-27
+FB545,CUST1087,Room was clean and staff friendly.,Positive,2025-09-23
+FB546,CUST1016,Great view from the balcony.,Positive,2025-07-24
+FB547,CUST1012,Room was clean and staff friendly.,Positive,2025-10-02
+FB548,CUST1119,AC was not working properly.,Negative,2025-08-14
+FB549,CUST1092,Happy with the quick check-in process.,Positive,2025-08-19
+FB550,CUST1070,Service was slow but food was good.,Neutral,2025-10-05
